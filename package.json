@@ -36,8 +36,8 @@
         "youtube-search": "^1.1.4"
     },
     "devDependencies": {
-        "eslint": "^6.8.0",
-        "eslint-config-airbnb-base": "^14.0.0",
+        "eslint": "^10.5.0",
+        "eslint-config-airbnb-base": "^15.0.0",
         "eslint-plugin-import": "^2.20.0",
         "nodemon": "^2.0.2"
     },
